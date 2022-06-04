@@ -1,1 +1,1 @@
-Welcome to the WSA-Sideloader wiki!
+Welcome to the WSA Sideloader wiki!
