@@ -1,3 +1,5 @@
+Starting from version 1.3.0, WSA Sideloader is compiled into an executable file using Nuitka. It is then distributed on GitHub Releases and Microsoft Store via the Inno installer.
+
 This page contains the instructions to compile an exe file from source code using Nuitka.
 
 1. Download the latest version of [Python 3.10 64 bit](https://www.python.org/downloads/windows/)
