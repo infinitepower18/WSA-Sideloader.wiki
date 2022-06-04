@@ -1,6 +1,7 @@
 This page contains the instructions to compile an exe file from source code using Nuitka.
 
 1. Download the latest version of [Python 3.10 64 bit](https://www.python.org/downloads/windows/)
-2. Install Nuitka via pip using the command 'pip install nuitka'
-3. Clone the repository, and in the root directory run the command 'nuitka --standalone sideloader.py --enable-plugin=pyqt5 --enable-plugin=tk-inter --windows-disable-console'. This may take some time depending on your computer.
-4. Copy the icon.ico file and adbfiles folder to the sideloader.dist folder.
+2. Install Nuitka via pip using the command `pip install nuitka`
+3. Clone the repository, and install the required dependencies using the command `pip install -r requirements.txt` in the root directory.
+4. In the root directory run the command `nuitka --standalone sideloader.py --enable-plugin=pyqt5 --enable-plugin=tk-inter --windows-disable-console`. This may take some time depending on your computer.
+5. Copy the icon.ico file and adbfiles folder to the sideloader.dist folder.
